@@ -1,0 +1,9 @@
+{
+  "Baseline": ["LAB-AllStaff"],
+  "Departments": {
+    "IT": ["LAB-Dept-IT", "LAB-App-ServiceDesk"],
+    "Finance": ["LAB-Dept-Finance", "LAB-App-ERP"],
+    "HR": ["LAB-Dept-HR", "LAB-App-HRIS"],
+    "Sales": ["LAB-Dept-Sales", "LAB-App-CRM"]
+  }
+}

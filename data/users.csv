@@ -1,0 +1,26 @@
+EmployeeId,GivenName,Surname,Department,JobTitle,UsageLocation
+LAB-0001,Adriana,Solano,IT,IT Manager,CR
+LAB-0002,Bruno,Castell,IT,Systems Administrator,CR
+LAB-0003,Celia,Navarro,IT,Service Desk Analyst,CR
+LAB-0004,Dario,Quintero,IT,Service Desk Analyst,CR
+LAB-0005,Elena,Vidal,IT,Security Analyst,CR
+LAB-0006,Fabian,Rosales,Finance,Finance Manager,CR
+LAB-0007,Gloria,Medrano,Finance,Accountant,CR
+LAB-0008,Hector,Lozano,Finance,Accountant,CR
+LAB-0009,Irene,Bastida,Finance,Payroll Specialist,CR
+LAB-0010,Joel,Carmona,Finance,Financial Analyst,CR
+LAB-0011,Karina,Duarte,Finance,Accounts Payable Clerk,CR
+LAB-0012,Leo,Escobar,HR,HR Manager,CR
+LAB-0013,Marta,Figueroa,HR,Recruiter,CR
+LAB-0014,Nestor,Galindo,HR,HR Generalist,CR
+LAB-0015,Olga,Herrera,HR,Training Coordinator,CR
+LAB-0016,Pablo,Ibarra,HR,HR Assistant,CR
+LAB-0017,Quira,Jurado,Sales,Sales Manager,CR
+LAB-0018,Ramiro,Leiva,Sales,Account Executive,CR
+LAB-0019,Silvia,Montes,Sales,Account Executive,CR
+LAB-0020,Tomas,Nieto,Sales,Account Executive,CR
+LAB-0021,Ursula,Ochoa,Sales,Sales Representative,CR
+LAB-0022,Victor,Paredes,Sales,Sales Representative,CR
+LAB-0023,Wendy,Robles,Sales,Sales Representative,CR
+LAB-0024,Ximena,Salas,Sales,Sales Operations Analyst,CR
+LAB-0025,Yago,Trejo,Sales,Customer Success Specialist,CR
