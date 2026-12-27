@@ -1,0 +1,16 @@
+# Local lab settings (tenant ID, domain, break-glass UPN)
+lab.config.json
+# Run evidence can contain object IDs: review and redact before sharing
+logs/
+exports/
+# Secrets
+*.pfx
+*.pem
+*.key
+*.cer
+.env*
+*secret*.json
+# Editor / OS
+.vscode/
+.DS_Store
+Thumbs.db
