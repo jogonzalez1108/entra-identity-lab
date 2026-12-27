@@ -1,0 +1,8 @@
+// Directory role and Conditional Access changes, last 7 days
+AuditLogs
+| where TimeGenerated > ago(7d)
+| where Category in ("RoleManagement", "Policy")
+| extend Actor = coalesce(tostring(InitiatedBy.user.userPrincipalName), tostring(InitiatedBy.app.displayName))
+| extend Target = coalesce(tostring(TargetResources[0].userPrincipalName), tostring(TargetResources[0].displayName))
+| project TimeGenerated, Category, OperationName, Actor, Target, Result
+| order by TimeGenerated desc

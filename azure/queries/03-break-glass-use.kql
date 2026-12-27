@@ -1,0 +1,8 @@
+// Any use of the emergency account is an incident until proven otherwise.
+// Replace the value in the portal; do not commit the real UPN.
+let BreakGlassUpn = "breakglass@yourlab.onmicrosoft.com";
+SigninLogs
+| where TimeGenerated > ago(7d)
+| where UserPrincipalName =~ BreakGlassUpn
+| project TimeGenerated, IPAddress, Location, AppDisplayName, ResultType, ConditionalAccessStatus
+| order by TimeGenerated desc

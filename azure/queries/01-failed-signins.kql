@@ -1,0 +1,7 @@
+// Failed sign-ins by user and reason, last 24 hours
+SigninLogs
+| where TimeGenerated > ago(24h)
+| where ResultType != "0"
+| summarize Failures = count(), LastSeen = max(TimeGenerated), IPs = make_set(IPAddress, 5)
+    by UserPrincipalName, ResultType, ResultDescription
+| order by Failures desc
