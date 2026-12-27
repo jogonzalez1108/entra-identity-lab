@@ -4,7 +4,9 @@ Joiner, mover and leaver automation, Conditional Access as code, and identity mo
 
 > This is a personal lab. The company and its users are fictional, and nothing here comes from an employer.
 >
-> **Status:** the PowerShell scripts pass 25 offline tests against an in-memory tenant, and the Bicep templates compile. They have not yet been run against a live tenant. [docs/evidence.md](docs/evidence.md) tracks that work.
+> **Live lab:** Microsoft Entra audit logs show user creation, group membership changes and account disablement in a personal tenant with nine lab security groups. For one disabled account, the logs also show a refresh-token validity update and three group membership removals.
+>
+> **Automated tests:** [GitHub Actions](https://github.com/jogonzalez1108/entra-identity-lab/actions/runs/52033682841) passed all 25 tests against an in-memory tenant, including a check that rerunning the joiner script leaves disabled accounts disabled. The Bicep templates compile. See the [evidence log](docs/evidence.md) for the live observations and remaining checks.
 
 ## The problem
 
